@@ -1,0 +1,14 @@
+.body {
+  margin: 0 auto;
+  max-width: 760px;
+  text-align: center;
+  font-size: clamp(18px, 2.2vw, 22px);
+  line-height: 1.7;
+  color: var(--text);
+}
+
+@media (max-width: 48em) {
+  .body {
+    text-align: left;
+  }
+}

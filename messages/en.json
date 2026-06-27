@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "title": "Jaras Alauatdinov — Frontend Developer",
+    "description": "Frontend Developer from Nukus, Karakalpakstan, building clean, fast, and accessible web interfaces with React, TypeScript, and Mantine."
+  },
+  "nav": { "about": "About", "experience": "Experience", "projects": "Projects", "contact": "Contact", "downloadCv": "Download CV" },
+  "hero": {
+    "greeting": "Hi, I'm Jaras 👋",
+    "tagline": "Frontend Developer building clean, fast, and accessible web interfaces with React, TypeScript, and Mantine.",
+    "location": "Nukus, Karakalpakstan, Uzbekistan",
+    "available": "Open to work",
+    "ctaProjects": "View Projects",
+    "ctaContact": "Get in touch"
+  },
+  "about": {
+    "title": "About",
+    "body": "I'm a frontend developer from Nukus, Karakalpakstan. I studied Information Technology at Nukus Technical College and grew my frontend skills at USTUDY, then joined UZINFOCOM as a Frontend Web Developer. I like turning designs into responsive, user-focused interfaces, and I care about clean code and good UX."
+  },
+  "experience": {
+    "title": "Experience",
+    "role": "Frontend Web Developer",
+    "company": "UZINFOCOM (Unified Integrator)",
+    "date": "Dec 2025 – May 2026",
+    "bullets": [
+      "Built and maintained responsive web interfaces using React, TypeScript, and Mantine.",
+      "Worked with designers and backend developers to ship features end to end.",
+      "Built reusable UI components and improved consistency across the product."
+    ]
+  },
+  "education": {
+    "title": "Education",
+    "items": [
+      "Nukus Technical College — Information Technology / Computer Systems (2024–2026)",
+      "USTUDY — Frontend Development (2024–2025)"
+    ]
+  },
+  "skills": { "title": "Skills" },
+  "projects": {
+    "title": "Projects",
+    "viewLive": "Live",
+    "viewCode": "Code",
+    "private": "Private repository",
+    "items": {
+      "history": {
+        "title": "Uzbekistan History — DTM Prep",
+        "description": "An interactive practice app for the Uzbekistan History DTM exam: categorized multiple-choice questions with instant feedback. Built with Next.js, React, and Tailwind CSS."
+      },
+      "physics": {
+        "title": "Physics DTM Study App",
+        "description": "A 28-day interactive study tool for Mechanics and Electromagnetism, with practice problems and progress tracking. Built with React."
+      }
+    }
+  },
+  "contact": {
+    "title": "Get in touch",
+    "body": "I'm open to frontend roles and freelance projects. Feel free to reach out.",
+    "email": "Email", "linkedin": "LinkedIn", "github": "GitHub", "telegram": "Telegram"
+  },
+  "footer": { "rights": "© 2026 Jaras Alauatdinov" }
+}

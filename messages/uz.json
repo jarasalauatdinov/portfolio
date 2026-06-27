@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "title": "Jaras Alauatdinov — Frontend dasturchi",
+    "description": "Nukuslik frontend dasturchi. React, TypeScript va Mantine bilan toza, tez va qulay veb-interfeyslar yarataman."
+  },
+  "nav": { "about": "Men haqimda", "experience": "Tajriba", "projects": "Loyihalar", "contact": "Aloqa", "downloadCv": "CV yuklab olish" },
+  "hero": {
+    "greeting": "Salom, men Jarasman 👋",
+    "tagline": "Frontend dasturchi. React, TypeScript va Mantine bilan toza, tez va qulay veb-interfeyslar yarataman.",
+    "location": "Nukus, Qoraqalpog'iston, O'zbekiston",
+    "available": "Ishga tayyor",
+    "ctaProjects": "Loyihalarni ko'rish",
+    "ctaContact": "Bog'lanish"
+  },
+  "about": {
+    "title": "Men haqimda",
+    "body": "Men Nukuslik frontend dasturchiman. Nukus texnikumida Axborot texnologiyalari yo'nalishida o'qidim, USTUDY'da frontend ko'nikmalarimni rivojlantirdim, so'ngra UZINFOCOM'da Frontend Web Developer bo'lib ishladim. Dizaynlarni moslashuvchan, foydalanuvchiga qulay interfeyslarga aylantirishni yoqtiraman va toza kod hamda yaxshi UX'ga e'tibor beraman."
+  },
+  "experience": {
+    "title": "Tajriba",
+    "role": "Frontend Web Developer",
+    "company": "UZINFOCOM (Yagona integrator)",
+    "date": "Dek 2025 – May 2026",
+    "bullets": [
+      "React, TypeScript va Mantine yordamida moslashuvchan veb-interfeyslar yaratdim va qo'llab-quvvatladim.",
+      "Dizaynerlar va backend dasturchilar bilan birgalikda funksiyalarni boshidan oxirigacha yetkazdim.",
+      "Qayta ishlatiladigan UI komponentlar yaratib, interfeys izchilligini yaxshiladim."
+    ]
+  },
+  "education": {
+    "title": "Ta'lim",
+    "items": [
+      "Nukus texnikumi — Axborot texnologiyalari / Kompyuter tizimlari (2024–2026)",
+      "USTUDY — Frontend dasturlash (2024–2025)"
+    ]
+  },
+  "skills": { "title": "Ko'nikmalar" },
+  "projects": {
+    "title": "Loyihalar",
+    "viewLive": "Sayt",
+    "viewCode": "Kod",
+    "private": "Yopiq repozitoriy",
+    "items": {
+      "history": {
+        "title": "O'zbekiston tarixi — DTM tayyorgarlik",
+        "description": "O'zbekiston tarixi DTM imtihoniga tayyorgarlik uchun interaktiv ilova: toifalarga ajratilgan test savollari va darhol natija. Next.js, React va Tailwind CSS'da qilingan."
+      },
+      "physics": {
+        "title": "Fizika DTM study ilovasi",
+        "description": "Mexanika va Elektromagnetizm bo'yicha 28 kunlik interaktiv mashq vositasi: masalalar va progress kuzatuvi bilan. React'da qilingan."
+      }
+    }
+  },
+  "contact": {
+    "title": "Bog'lanish",
+    "body": "Frontend ish o'rinlari va frilans loyihalarga ochiqman. Bemalol yozing.",
+    "email": "Email", "linkedin": "LinkedIn", "github": "GitHub", "telegram": "Telegram"
+  },
+  "footer": { "rights": "© 2026 Jaras Alauatdinov" }
+}

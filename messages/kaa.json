@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "title": "Jaras Alauatdinov — Frontend Developer",
+    "description": "Nókisten frontend developer. React, TypeScript hám Mantine menen taza, tez hám qolaylı veb-interfeysler jaratamań."
+  },
+  "nav": { "about": "Men haqqımda", "experience": "Tájiriybe", "projects": "Joybarlar", "contact": "Baylanıs", "downloadCv": "CV júklep alıw" },
+  "hero": {
+    "greeting": "Sálem, men Jaraspan 👋",
+    "tagline": "Frontend Developer. React, TypeScript hám Mantine menen taza, tez hám qolaylı veb-interfeysler jaratamań.",
+    "location": "Nókis, Qaraqalpaqstan, Ózbekstan",
+    "available": "Jumısqa tayar",
+    "ctaProjects": "Joybarlardı kóriw",
+    "ctaContact": "Baylanısıw"
+  },
+  "about": {
+    "title": "Men haqqımda",
+    "body": "Men Nókisten frontend developermen. Nókis texnikumında Informaciyalıq texnologiyalar boyınsha oqıdım, USTUDY-de frontend kónlikpelerimdi rawajlandırdım, soń UZINFOCOM-da Frontend Web Developer bolıp isledim. Dizaynlardı qolaylı, paydalanıwshıǵa ıńǵaylı interfeyslerge aylandırıwdı unatamań."
+  },
+  "experience": {
+    "title": "Tájiriybe",
+    "role": "Frontend Web Developer",
+    "company": "UZINFOCOM (Birden integrator)",
+    "date": "Dek 2025 – May 2026",
+    "bullets": [
+      "React, TypeScript hám Mantine menen qolaylı veb-interfeysler jarattım hám qollap-quwatladım.",
+      "Dizaynerler hám backend developerler menen birge funkciyalardı toliq isledim.",
+      "Qayta paydalanılatuǵın UI komponentler jaratıp, interfeys birligin jaqsıladım."
+    ]
+  },
+  "education": {
+    "title": "Bilim",
+    "items": [
+      "Nókis texnikumı — Informaciyalıq texnologiyalar / Kompyuter sistemaları (2024–2026)",
+      "USTUDY — Frontend programmalaw (2024–2025)"
+    ]
+  },
+  "skills": { "title": "Kónlikpeler" },
+  "projects": {
+    "title": "Joybarlar",
+    "viewLive": "Sayt",
+    "viewCode": "Kod",
+    "private": "Jabıq repozitoriy",
+    "items": {
+      "history": {
+        "title": "Ózbekstan tariyxı — DTM tayarlıq",
+        "description": "Ózbekstan tariyxı DTM imtixanına tayarlıq ushın interaktiv qosımsha: kategoriyalarǵa bólingen test sorawları hám derhal nátiyje. Next.js, React hám Tailwind CSS-te islengen."
+      },
+      "physics": {
+        "title": "Fizika DTM study qosımshası",
+        "description": "Mexanika hám Elektromagnetizm boyınsha 28 kúnlik interaktiv shınıǵıw quralı: máseleler hám progress baqlaw menen. React-te islengen."
+      }
+    }
+  },
+  "contact": {
+    "title": "Baylanıs",
+    "body": "Frontend jumıs orınları hám frilans joybarlarǵa ashıqpan. Erkin jazıń.",
+    "email": "Email", "linkedin": "LinkedIn", "github": "GitHub", "telegram": "Telegram"
+  },
+  "footer": { "rights": "© 2026 Jaras Alauatdinov" }
+}
